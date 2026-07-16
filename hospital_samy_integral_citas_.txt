@@ -1,0 +1,9 @@
+http://localhost/hospital_samy_integral/login.php
+
+http://localhost/hospital_samy_integral/herramientas/crear_usuario.php
+6ItgSSzasxCbNoaaVKDYP2zu
+
+Dr Rojas
+Galleta22
+
+Diego Cárdenas
